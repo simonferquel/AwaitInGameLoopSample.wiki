@@ -7,6 +7,8 @@ Additionally, I am actually not a native English speaker. I found the subject so
 # Prerequisites
 This sample requires Visual Studio 2015 preview (as it's the only compiler out there to implement *await*). It has also been built on top of Windows 8.1 SDK (but nothing specific to Windows 8/8.1 is used in the code, so it should not require too much work to make it build for Windows 7 and the DirectX 11 SDK).
 
+The code associated with the article lies within the github project : https://github.com/simonferquel/AwaitInGameLoopSample.
+
 # Why this sample ?
 The *await* keyword and resumable functions form a proposal for a future version of C++. You can see the last version of the paper here : http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4134.pdf.
 *Await* is traditionally understood as some magic stuff that makes source code seem sequential (with all the language structures that we love in sequential code, like loops, conditional statements,...) but behave asynchronously that does not block. It's fantastic for asynchronous IO, it's fantastic to synchronize various asynchronous processes (like reading asynchronously a block from a file, then pushing the block asynchronously to a web API and so on until the file is completely processed), and it's pure awesomeness in terms of readability and maintainability. *Await* appeared a few years ago in C# and it has dramatically changed the way C# developers code asynchronous workflows, and many developers who were previously afraid of asynchronous development have changed their mind thanks to *await*.
