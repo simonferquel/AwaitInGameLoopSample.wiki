@@ -29,6 +29,7 @@ The program is built like a single-threaded game around a classic Update/Render 
 - **then** make the message disappear using a fade-out animation
 - **then** change the window background color randomly
 - **then** wait for half a second before the next loop run.
+
 The keyword there is "then". There is clearly some kind of synchronization implied. The second important thing is the notion of time (fade-in and fade-out animation time, the 0.5 sec timer, and the time waiting for the user to click) in most of the different steps, and the fact that the game logic must run inside a game loop that should run at 60 frame per second. Obviously we cannot write classic synchronous code like this:
 ```C++
 for(;;){
